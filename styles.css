@@ -1,0 +1,135 @@
+:root {
+  --color-bg-light: #F8F5F1;
+  --color-card-beige: #EFE4D8;
+  --color-brand-primary: #D4B2A7;
+  --color-brand-secondary: #8E8EA8;
+  
+  /* Status Badge Colors */
+  --badge-amber: #E29578;  /* Amber = Coming Soon */
+  --badge-green: #83C5BE;  /* Green = Open Now */
+  --badge-gray:  #A8A29E;  /* Gray  = Closed */
+  --badge-blue:  #8E8EA8;  /* Blue  = Open Soon */
+}
+
+body {
+  background-color: var(--color-bg-light);
+  color: #333333;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.bg-light-custom {
+  background-color: var(--color-card-beige);
+}
+
+.custom-nav {
+  background-color: var(--color-card-beige);
+}
+
+.custom-footer {
+  background-color: var(--color-brand-secondary);
+}
+
+/* 2 Consistent Brand Colors Used Across Page */
+.btn-primary-pill {
+  background-color: var(--color-brand-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px; /* Pill Shape */
+  padding: 0.5rem 1.5rem;
+  transition: all 0.3s ease; /* CSS Transition */
+}
+
+.btn-primary-pill:hover {
+  background-color: #C09B8E;
+  color: #ffffff;
+  filter: brightness(0.95);
+}
+
+.btn-outline-pill, .btn-outline-light-pill {
+  border: 2px solid var(--color-brand-primary);
+  color: var(--color-brand-primary);
+  border-radius: 50px; /* Pill Shape */
+  padding: 0.5rem 1.5rem;
+  background: transparent;
+  transition: all 0.3s ease; /* CSS Transition */
+}
+
+.btn-outline-pill:hover, .btn-outline-light-pill:hover {
+  background-color: var(--color-brand-primary);
+  color: #ffffff;
+}
+
+/* Status Badges */
+.badge {
+  border-radius: 50px;
+  padding: 0.4em 0.8em;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.badge-amber { background-color: var(--badge-amber); color: #fff; }
+.badge-green { background-color: var(--badge-green); color: #fff; }
+.badge-gray  { background-color: var(--badge-gray);  color: #fff; }
+.badge-blue  { background-color: var(--badge-blue);  color: #fff; }
+
+/* Hero Section Elements */
+.hero-section {
+  background: linear-gradient(135deg, var(--color-card-beige) 0%, var(--color-bg-light) 100%);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  opacity: 0.6;
+  z-index: 0;
+}
+.blob-1 {
+  width: 200px;
+  height: 200px;
+  background-color: var(--color-brand-primary);
+  top: -20px;
+  left: -20px;
+}
+.blob-2 {
+  width: 250px;
+  height: 250px;
+  background-color: var(--color-brand-secondary);
+  bottom: -40px;
+  right: -40px;
+}
+
+.frosted-glass-card {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+}
+
+/* Hamburger Toggle */
+.cursor-pointer {
+  cursor: pointer;
+}
+.mobile-drawer {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+#nav-toggle:checked ~ .mobile-drawer {
+  display: flex;
+}
+
+/* CSS Grid Decision */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
